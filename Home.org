@@ -1,5 +1,5 @@
 ** Premise
-- general self-learning App
+*** general self-learning App
 - Initial phase
   - user registration
   - user stat tracking
@@ -9,5 +9,7 @@
       - question/answer/category
       - question/answer
       - custom e.g. video, images.
-- Post-MVP
+*** Post-MVP
   - guided language lessons
+*** CSS
+  - Bulma
